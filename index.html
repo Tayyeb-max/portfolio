@@ -268,7 +268,7 @@
   <header class="nav" id="nav">
     <div class="nav__pill">
       <a href="#top" class="brand" aria-label="Tayyeb Aslam, back to top">
-        <img class="brand__mark" src="/img/tayyeb.webp" width="100" height="100" alt="Tayyeb Aslam" decoding="async" />
+        <img class="brand__mark" src="/img/tayyeb.webp" width="100" height="100" alt="Photo of Tayyeb Aslam" decoding="async" />
         <span class="brand__name">Tayyeb Aslam</span>
       </a>
       <nav class="nav__links" aria-label="Sections">
@@ -506,32 +506,56 @@
         </article>
 
         <!-- 03 Quick Switch -->
-        <article class="case case--qs case--text reveal" id="quickswitch" aria-labelledby="t-qs">
+        <article class="case case--qs reveal" id="quickswitch" aria-labelledby="t-qs">
           <div class="case__head">
             <p class="case__kicker"><span class="case__no">03</span>Main contributor · Live</p>
             <h3 class="case__title" id="t-qs">Quick Switch 24/7</h3>
             <p class="case__tagline">A B2B marketplace between SIM port-number vendors and resellers.</p>
           </div>
           <div class="case__visual">
-            <div class="poster">
-              <div class="poster__top"><span class="poster__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="poster__id"><b>Quick Switch 24/7</b><span>Vendor · reseller marketplace</span></span></div>
-              <ul class="bigstats" aria-label="In numbers">
-              <li><b>1,600+</b><span>carrier numbers managed</span></li>
-              <li><b>570+</b><span>of them sold</span></li>
-              <li><b>3</b><span>portals</span></li>
-              <li><b>79</b><span>pages, plus a separate NestJS API</span></li>
-            </ul>
-              <ul class="poster__feats" aria-label="What I built"><li>Orders</li><li>Disputes, refunds, replacements</li><li>Supply-request cascade</li><li>Vendor payout ledger</li><li>Audit logging</li><li>Encrypted carrier credentials</li></ul>
+            <div class="stage">
+              <figure class="stage__main">
+                <div class="browser">
+                  <span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url">Admin portal · local run, demo data</span></span>
+                  <img src="/img/work/quick-switch/admin-dashboard-640.webp" srcset="/img/work/quick-switch/admin-dashboard-640.webp 640w, /img/work/quick-switch/admin-dashboard.webp 1400w" sizes="(max-width: 900px) 88vw, 46vw" width="1400" height="875" loading="lazy" decoding="async" alt="Quick Switch 24/7 admin dashboard: revenue, orders, numbers in stock, active vendors and customers, and a sales trend (local run, demo data)" />
+                </div>
+                <figcaption>Admin dashboard: revenue, orders and stock (local run, demo data)</figcaption>
+              </figure>
+              <div class="stage__float">
+                <div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+                  <img src="/img/work/quick-switch/customer-dashboard-640.webp" srcset="/img/work/quick-switch/customer-dashboard-640.webp 640w, /img/work/quick-switch/customer-dashboard.webp 1400w" sizes="(max-width: 900px) 46vw, 20vw" width="1400" height="875" loading="lazy" decoding="async" alt="Quick Switch 24/7 customer portal: wallet balance and recent orders (local run, demo data)" />
+                </div>
+              </div>
             </div>
           </div>
           <div class="case__body">
             <p>It manages 1,600+ carrier numbers, 570+ of them sold, through three portals (79 pages) and a separate NestJS API.</p>
             <p>On both sides I built orders, disputes with refunds and replacements, the cascade that routes supply requests to vendors, the vendor payout ledger, audit logging and encrypted carrier credentials.</p>
+            <ul class="stats stats--4" aria-label="In numbers">
+              <li><b>1,600+</b><span>carrier numbers managed</span></li>
+              <li><b>570+</b><span>of them sold</span></li>
+              <li><b>3</b><span>portals</span></li>
+              <li><b>79</b><span>pages, plus a NestJS API</span></li>
+            </ul>
             <ul class="tags" aria-label="Tech"><li>Next.js</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li></ul>
             <div class="case__cta">
               <a class="btn btn--light" href="https://quickswitch247.com" target="_blank" rel="noopener">quickswitch247.com <span aria-hidden="true">↗</span></a>
             </div>
-            <p class="case__note">Invitation-only platform: the public site is its sign-in page, so there are no screenshots here.</p>
+            <p class="case__note">Invitation-only platform. The screenshots are from a local run with demo companies and numbers, not the live data.</p>
+          </div>
+          <div class="case__gallery case__gallery--2">
+            <figure>
+              <div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+                <img src="/img/work/quick-switch/orders-640.webp" srcset="/img/work/quick-switch/orders-640.webp 640w, /img/work/quick-switch/orders.webp 1400w" sizes="(max-width: 700px) 88vw, 40vw" width="1400" height="875" loading="lazy" decoding="async" alt="Quick Switch 24/7 orders list with customers, carriers, area codes and quantities (local run, demo data)" />
+              </div>
+              <figcaption>Orders across customers and carriers</figcaption>
+            </figure>
+            <figure>
+              <div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+                <img src="/img/work/quick-switch/inventory-640.webp" srcset="/img/work/quick-switch/inventory-640.webp 640w, /img/work/quick-switch/inventory.webp 1400w" sizes="(max-width: 700px) 88vw, 40vw" width="1400" height="875" loading="lazy" decoding="async" alt="Quick Switch 24/7 carrier-number inventory with totals, filters and per-vendor batches (local run, demo data)" />
+              </div>
+              <figcaption>Carrier-number inventory with vendor traceability</figcaption>
+            </figure>
           </div>
         </article>
 
