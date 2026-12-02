@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tayyeb-aslam.vercel.app/sitemap.xml
+Sitemap: https://tayyabaslam.dev/sitemap.xml

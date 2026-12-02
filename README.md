@@ -1,7 +1,7 @@
-# tayyeb-aslam.vercel.app
+# tayyabaslam.dev
 
 Personal site of Tayyeb Aslam, full-stack developer.
-Live: https://tayyeb-aslam.vercel.app
+Live: https://tayyabaslam.dev
 
 Plain HTML, CSS and JavaScript. No framework and no build step.
 
