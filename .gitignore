@@ -4,5 +4,6 @@ desktop.ini
 .folder_icon.ico
 *.jpeg
 docs/references/*.png
-.vercel
 node_modules
+.vercel
+.env*

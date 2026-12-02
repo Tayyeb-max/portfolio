@@ -6,3 +6,5 @@ docs
 README.md
 .git
 .gitignore
+.env*
+.vercel
