@@ -463,6 +463,46 @@ section { padding-inline: var(--gutter); }
   .project__shots .own__shot:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 color-mix(in srgb, var(--accent) 30%, transparent); }
 }
 
+/* rows led by a big screenshot */
+.project--feature {
+  grid-template-areas:
+    "no hero hero"
+    "no main tags"
+    ".  shots shots";
+  row-gap: clamp(1.2rem, 2.4vw, 1.8rem);
+}
+.project--feature .project__no { grid-area: no; }
+.project--feature .project__main { grid-area: main; }
+.project--feature .project__tags { grid-area: tags; }
+.project--feature .project__shots { grid-area: shots; margin-top: 0; }
+.project__hero { grid-area: hero; margin: 0; min-width: 0; }
+.project__hero .own__shot { box-shadow: 8px 8px 0 color-mix(in srgb, var(--ink) 12%, transparent); }
+.project__hero figcaption,
+.project__shots figcaption {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 0.85rem;
+}
+@media (hover: hover) {
+  .project__hero a.own__shot:hover { transform: translate(-2px, -2px); box-shadow: 11px 11px 0 color-mix(in srgb, var(--accent) 30%, transparent); }
+}
+
+/* compact list of projects I only touched lightly */
+.also { margin-top: clamp(2rem, 4vw, 3rem); }
+.also__title {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.also__list { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin-top: 0.7rem; color: var(--ink-soft); }
+.also__list li + li::before { content: "·"; color: var(--ink-faint); margin-right: 1.4rem; }
+
 /* ----------------------------- own projects ----------------------------- */
 .own__list { display: grid; gap: clamp(2.5rem, 5vw, 4rem); }
 .own__item {
@@ -660,6 +700,7 @@ section { padding-inline: var(--gutter); }
   .project::before { left: -0.75rem; }
   .project--demo { grid-template-areas: "no main" ". tags" ". shots"; }
   .project__shots { grid-area: shots; }
+  .project--feature { grid-template-areas: "hero hero" "no main" ". tags" ". shots"; }
   .own__item { grid-template-columns: 1fr; }
   .numbers__list { grid-template-columns: 1fr; gap: 2.2rem; }
   .numbers__text { max-width: 40ch; }

@@ -147,32 +147,38 @@
         <div class="sec__aside">
           <span class="section-head__no reveal">§01</span>
           <h2 class="section-head__title" id="work-title"><span class="mask"><span class="mask__inner">Work at VirtueNetz</span></span></h2>
-          <p class="section-head__note reveal" style="--d:.1s">Full-stack developer, May 2024 to now. Client projects; where a public demo with fictional data exists, it’s linked.</p>
+          <p class="section-head__note reveal" style="--d:.1s">Full-stack developer, May 2024 to now. Client projects; where a public demo with fictional data exists, it’s linked. Pictures are screenshots of the real sites, demos with fictional data, or my own project docs.</p>
         </div>
 
         <div class="sec__main">
           <ol class="projects">
             <li class="project reveal">
               <span class="project__no">01</span>
+              <!-- DentaFlow screenshots: when they exist, add class "project--feature" to this <li>
+                   and a <figure class="project__hero"> block here (same as the HR row below),
+                   images under /img/work/dentaflow/. Add the live links to .project__links only once
+                   https://dentaflow.tayyabaslam.dev and https://dentaflow-admin.tayyabaslam.dev answer 200. -->
               <div class="project__main">
-                <p class="project__role">Top contributor · In production</p>
-                <h3 class="project__title">Graphy Arabia</h3>
-                <p class="project__desc">A lab-management platform for orthodontic labs, used by 24 active doctors plus the lab’s specialists and designers. It holds 260+ patient cases and 500+ treatment plans.</p>
-                <p class="project__desc">I worked across the API, the web app (87 pages) and the admin panel (25 pages): a multi-step treatment-plan workflow, secure upload of 3D scans and X-rays, PDF generation, real-time notifications and chat over WebSockets, and scheduled jobs. The schema went through 90+ migrations while the app was live.</p>
-                <!-- Graphy Arabia demo: no public demo yet. When a demo with fictional data is live,
-                     add it here the same way as the HR Recruitment Platform row below:
-                     a .project__note line, an .own__links "Live demo" link, and a .project__shots
-                     block (plus the .project--demo class on this <li>). -->
+                <p class="project__role">Lab platform · White-label</p>
+                <h3 class="project__title">DentaFlow</h3>
+                <p class="project__desc">A lab-management platform for orthodontic labs. I built the platform that runs an orthodontic lab’s production system: 24 active doctors, 260+ patient cases and 500+ treatment plans, with a web app of 87 pages, an admin panel of 25 pages and 90+ database migrations. DentaFlow is my white-label version of it, with a UI I redesigned (“Clinical Calm”).</p>
+                <p class="project__desc">It covers a multi-step treatment-plan workflow, secure upload of 3D scans and X-rays, PDF generation, real-time notifications and chat over WebSockets, and scheduled jobs.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
                 <li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>WebSockets</li>
               </ul>
             </li>
 
-            <li class="project project--demo reveal">
+            <li class="project project--feature reveal">
               <span class="project__no">02</span>
+              <figure class="project__hero">
+                <a class="own__shot" href="https://hr.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/img/hr-pipeline-640.webp" srcset="/img/hr-pipeline-640.webp 640w, /img/hr-pipeline.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                </a>
+                <figcaption>Candidate pipeline for one job (demo, fictional data)</figcaption>
+              </figure>
               <div class="project__main">
-                <p class="project__role">Main contributor</p>
+                <p class="project__role">Main contributor · Live demo</p>
                 <h3 class="project__title">HR Recruitment Platform</h3>
                 <p class="project__desc">A multi-tenant applicant tracking system with 58 pages and 131 API routes. Companies share one database, and tenant isolation is enforced in server-side route guards.</p>
                 <p class="project__desc">It covers job management, custom application forms and interview scheduling, with Playwright end-to-end tests. Job descriptions and candidate screening are AI-assisted through the Gemini API, which returns JSON that’s validated before it’s used.</p>
@@ -185,15 +191,15 @@
               <div class="project__shots">
                 <figure>
                   <a class="own__shot" href="https://hr.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                    <img src="/img/hr-pipeline-640.webp" srcset="/img/hr-pipeline-640.webp 640w, /img/hr-pipeline.webp 1400w" sizes="(max-width: 560px) 88vw, (max-width: 860px) 44vw, 26vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                    <img src="/img/hr-dashboard-640.webp" srcset="/img/hr-dashboard-640.webp 640w, /img/hr-dashboard.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 42vw, 27vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
                   </a>
-                  <figcaption>Candidate pipeline for one job</figcaption>
+                  <figcaption>Hiring dashboard</figcaption>
                 </figure>
                 <figure>
                   <a class="own__shot" href="https://hr.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                    <img src="/img/hr-dashboard-640.webp" srcset="/img/hr-dashboard-640.webp 640w, /img/hr-dashboard.webp 1400w" sizes="(max-width: 560px) 88vw, (max-width: 860px) 44vw, 26vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                    <img src="/img/work/hr/interviews-640.webp" srcset="/img/work/hr/interviews-640.webp 640w, /img/work/hr/interviews.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 42vw, 27vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
                   </a>
-                  <figcaption>Hiring dashboard</figcaption>
+                  <figcaption>Interview schedule</figcaption>
                 </figure>
               </div>
             </li>
@@ -203,39 +209,148 @@
               <div class="project__main">
                 <p class="project__role">Main contributor · Live</p>
                 <h3 class="project__title">Quick Switch 24/7</h3>
-                <p class="project__desc">A B2B marketplace between SIM port-number vendors and resellers. It manages 1,600+ carrier numbers, 570+ of them sold, through three portals (79 pages) and a separate API.</p>
+                <p class="project__desc">A B2B marketplace between SIM port-number vendors and resellers. It manages 1,600+ carrier numbers, 570+ of them sold, through three portals (79 pages) and a separate NestJS API.</p>
+                <p class="project__desc">On both sides I built orders, disputes with refunds and replacements, the cascade that routes supply requests to vendors, the vendor payout ledger, audit logging and encrypted carrier credentials.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
-                <li>Next.js</li><li>TypeScript</li><li>Node.js</li>
+                <li>Next.js</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li>
               </ul>
             </li>
 
             <li class="project reveal">
               <span class="project__no">04</span>
               <div class="project__main">
-                <p class="project__role">Web + Android</p>
-                <h3 class="project__title">Clinic Finance Manager</h3>
-                <p class="project__desc">A Next.js web app and an Android app in React Native (Expo). The app works offline, unlocks with biometrics and runs in English and Urdu. It has role-based access with an audit log, Excel export, voice entry and an LLM assistant. Google Play releases go through an automated pipeline, and Redis handles caching.</p>
+                <p class="project__role">Main contributor · Arabic and English</p>
+                <h3 class="project__title">Restaurant Social</h3>
+                <p class="project__desc">A service that turns a restaurant’s menu, photos and brand colours into a week of social posts that the owner approves from their phone. I built most of the web app, in Arabic (right to left) and English: owner onboarding, the post calendar and review queue, and AI-drafted captions paid for with credits.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
-                <li>Next.js</li><li>React Native</li><li>Expo</li><li>Redis</li>
+                <li>Next.js</li><li>TypeScript</li><li>Arabic RTL</li>
               </ul>
             </li>
 
             <li class="project reveal">
               <span class="project__no">05</span>
               <div class="project__main">
-                <p class="project__role">Data pipeline</p>
-                <h3 class="project__title">Teams call-data pipeline</h3>
-                <p class="project__desc">Python on Azure Functions that loads Microsoft Teams call records every night into Data Lake Gen2 and Azure SQL, with automated data tests and alerts.</p>
+                <p class="project__role">Web + API + Android</p>
+                <h3 class="project__title">Clinic Finance Manager</h3>
+                <p class="project__desc">I built a clinic’s finance system: a Next.js web app, an Express API and an Android app in React Native (Expo). The app works offline, unlocks with biometrics and runs in English and Urdu. It has role-based access with an audit log, Excel export, voice entry and an LLM assistant. Google Play releases go through an automated pipeline, and Redis handles caching.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
-                <li>Python</li><li>Azure Functions</li><li>Azure SQL</li>
+                <li>Next.js</li><li>React Native</li><li>Expo</li><li>Express</li><li>Redis</li>
               </ul>
             </li>
 
             <li class="project reveal">
               <span class="project__no">06</span>
+              <div class="project__main">
+                <p class="project__role">API + admin panel</p>
+                <h3 class="project__title">Thrive</h3>
+                <p class="project__desc">A platform that turns sustainability education into a game for schools: students log eco-friendly actions and earn points in challenges. On the Express API and the Next.js admin panel I built school registration with email verification and approval, roles and permissions that update live over Socket.IO, session management, audit logs, push notifications and a Jest suite of 248 tests.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Next.js</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>Socket.IO</li>
+              </ul>
+            </li>
+
+            <li class="project project--feature reveal">
+              <span class="project__no">07</span>
+              <figure class="project__hero">
+                <div class="own__shot">
+                  <img src="/img/work/trustbrig/landing-640.webp" srcset="/img/work/trustbrig/landing-640.webp 640w, /img/work/trustbrig/landing.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="TrustBrig home page: The operating ecosystem for secure global transactions" />
+                </div>
+                <figcaption>TrustBrig’s public site. My part was the admin console</figcaption>
+              </figure>
+              <div class="project__main">
+                <p class="project__role">Admin console</p>
+                <h3 class="project__title">TrustBrig</h3>
+                <p class="project__desc">An escrow platform that holds a payment until both sides are verified and the agreed conditions are met. On the operator console I redesigned the escrow, file-review and large-disbursement queues, moved every admin page onto one set of shared tables, tiles and filters, and made the brand configurable for a white-label build.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Next.js</li><li>React</li><li>Redux Toolkit</li><li>Tailwind</li>
+              </ul>
+            </li>
+
+            <li class="project project--feature reveal">
+              <span class="project__no">08</span>
+              <figure class="project__hero">
+                <div class="own__shot">
+                  <img src="/img/work/teams-pipeline/flow-640.webp" srcset="/img/work/teams-pipeline/flow-640.webp 640w, /img/work/teams-pipeline/flow.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="Diagram of the nightly run: Microsoft Graph and the Teams Queue API are ingested into an ADLS raw lake, then loaded into Azure SQL, with alerts on failure" />
+                </div>
+                <figcaption>The nightly flow, from the diagram I wrote for the project docs</figcaption>
+              </figure>
+              <div class="project__main">
+                <p class="project__role">Data pipeline · Sole developer</p>
+                <h3 class="project__title">Teams call-data pipeline</h3>
+                <p class="project__desc">Python on Azure Functions that loads Microsoft Teams call records every night into Data Lake Gen2 and Azure SQL, with automated data tests and alerts. Infrastructure is in Bicep, and CI runs the tests against SQL Server with dependency and secret scans.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Python</li><li>Azure Functions</li><li>Azure SQL</li><li>Bicep</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">09</span>
+              <div class="project__main">
+                <p class="project__role">E-invoicing</p>
+                <h3 class="project__title">ZATCA e-invoicing gateway</h3>
+                <p class="project__desc">A gateway that turns invoice data into Saudi ZATCA Phase 2 e-invoices: it builds UBL 2.1 XML, signs it, adds the QR code and sends it to ZATCA for clearance or reporting, with a REST API and a React dashboard. Invoices are cleared and reported without errors in ZATCA’s developer sandbox.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Node.js</li><li>React</li><li>UBL 2.1</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">10</span>
+              <div class="project__main">
+                <p class="project__role">API + admin panel</p>
+                <h3 class="project__title">FusionGo</h3>
+                <p class="project__desc">A shipment and delivery platform. I built the shipment and driver modules of the API, including delivery completion with a signature and live driver location over Socket.IO, plus the matching admin pages for shipments, drivers and task assignment.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Express</li><li>PostgreSQL</li><li>Socket.IO</li><li>Next.js</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">11</span>
+              <div class="project__main">
+                <p class="project__role">API</p>
+                <h3 class="project__title">TechnicianID</h3>
+                <p class="project__desc">A system for technicians who carry out horse surveys, with an admin panel that assigns the horses. On the API I built admin endpoints, bulk survey sync, email OTP verification and the Docker setup.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Node.js</li><li>Express</li><li>Docker</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">12</span>
+              <div class="project__main">
+                <p class="project__role">Internal tool</p>
+                <h3 class="project__title">Fixo Report Builder</h3>
+                <p class="project__desc">Office staff photograph a technician’s paper form, an LLM reads it into a draft report, staff check it against the photo, and the app issues a branded PDF. I set up the Supabase schema, migrations and sign-in, and worked on the report editor, the scan retries and the PDF layout.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Next.js</li><li>Supabase</li><li>React PDF</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">13</span>
+              <div class="project__main">
+                <p class="project__role">Laravel</p>
+                <h3 class="project__title">VN Account Solution</h3>
+                <p class="project__desc">An accounting and invoicing app in Laravel. I fixed and shipped changes from staging to live: invoices and overdue status, transactions, purchase-history filters and email templates.</p>
+              </div>
+              <ul class="project__tags" aria-label="Tech">
+                <li>Laravel</li><li>PHP</li>
+              </ul>
+            </li>
+
+            <li class="project reveal">
+              <span class="project__no">14</span>
               <div class="project__main">
                 <p class="project__role">Upgrade · CI/CD</p>
                 <h3 class="project__title">Laravel 13 upgrade</h3>
@@ -246,6 +361,13 @@
               </ul>
             </li>
           </ol>
+
+          <div class="also reveal">
+            <h3 class="also__title">Also worked on</h3>
+            <ul class="also__list">
+              <li>Kitchen Konnect</li><li>Global Resource Advisor</li><li>Leave management system</li><li>Pacoon</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
