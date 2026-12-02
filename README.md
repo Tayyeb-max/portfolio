@@ -57,5 +57,5 @@ row). Extra screenshots go in a `.project__shots` block after the tags. Screensh
 usable screenshot stay text-only. Never use a sign-in page as a project picture, and never
 show anything with real people's data.
 
-The DentaFlow row has a comment marking where its screenshots and live links go once they exist.
+The DentaFlow row links its two demo sites (doctor portal and lab admin, fictional data).
 `assets/work-candidates/` holds raw screenshot candidates and is not committed or deployed.

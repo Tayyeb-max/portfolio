@@ -152,21 +152,42 @@
 
         <div class="sec__main">
           <ol class="projects">
-            <li class="project reveal">
+            <li class="project project--feature reveal">
               <span class="project__no">01</span>
-              <!-- DentaFlow screenshots: when they exist, add class "project--feature" to this <li>
-                   and a <figure class="project__hero"> block here (same as the HR row below),
-                   images under /img/work/dentaflow/. Add the live links to .project__links only once
-                   https://dentaflow.tayyabaslam.dev and https://dentaflow-admin.tayyabaslam.dev answer 200. -->
+              <figure class="project__hero">
+                <a class="own__shot" href="https://dentaflow-admin.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="/img/work/dentaflow/admin-dashboard-640.webp" srcset="/img/work/dentaflow/admin-dashboard-640.webp 640w, /img/work/dentaflow/admin-dashboard.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                </a>
+                <figcaption>Lab admin dashboard: case overview and pipeline (demo, fictional data)</figcaption>
+              </figure>
               <div class="project__main">
-                <p class="project__role">Lab platform · White-label</p>
+                <p class="project__role">Lab platform · Live demo</p>
                 <h3 class="project__title">DentaFlow</h3>
                 <p class="project__desc">A lab-management platform for orthodontic labs. I built the platform that runs an orthodontic lab’s production system: 24 active doctors, 260+ patient cases and 500+ treatment plans, with a web app of 87 pages, an admin panel of 25 pages and 90+ database migrations. DentaFlow is my white-label version of it, with a UI I redesigned (“Clinical Calm”).</p>
                 <p class="project__desc">It covers a multi-step treatment-plan workflow, secure upload of 3D scans and X-rays, PDF generation, real-time notifications and chat over WebSockets, and scheduled jobs.</p>
+                <p class="own__links project__links">
+                  <a href="https://dentaflow.tayyabaslam.dev" target="_blank" rel="noopener">Doctor portal <span aria-hidden="true">↗</span></a>
+                  <a href="https://dentaflow-admin.tayyabaslam.dev" target="_blank" rel="noopener">Lab admin <span aria-hidden="true">↗</span></a>
+                </p>
+                <p class="project__note">Demo with fictional data; one-click demo logins on the sign-in page.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
                 <li>Next.js</li><li>Node.js</li><li>PostgreSQL</li><li>WebSockets</li>
               </ul>
+              <div class="project__shots">
+                <figure>
+                  <a class="own__shot" href="https://dentaflow.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="/img/work/dentaflow/treatment-plan-640.webp" srcset="/img/work/dentaflow/treatment-plan-640.webp 640w, /img/work/dentaflow/treatment-plan.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 42vw, 27vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                  </a>
+                  <figcaption>A case and its treatment-plan status, doctor portal</figcaption>
+                </figure>
+                <figure>
+                  <a class="own__shot" href="https://dentaflow.tayyabaslam.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                    <img src="/img/work/dentaflow/case-conversation-640.webp" srcset="/img/work/dentaflow/case-conversation-640.webp 640w, /img/work/dentaflow/case-conversation.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 42vw, 27vw" width="1400" height="875" loading="lazy" decoding="async" alt="" />
+                  </a>
+                  <figcaption>Case chat between doctor, specialist and designer</figcaption>
+                </figure>
+              </div>
             </li>
 
             <li class="project project--feature reveal">
