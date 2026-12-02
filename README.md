@@ -14,7 +14,7 @@ Plain HTML, CSS and JavaScript. No framework and no build step.
 | `main.js`               | Smooth scroll, line reveals, progress bar, marquee, nav state   |
 | `hero3d.js`             | Optional WebGL shape in the hero (large screens only)           |
 | `vendor/`               | Lenis 1.1.20 and Three.js r160, served from this site           |
-| `img/`                  | Screenshots of my own live projects (WebP)                      |
+| `img/`                  | Screenshots of my live projects and the HR demo (WebP)          |
 | `Tayyeb-Aslam-CV.pdf`   | CV linked from the page                                         |
 | `og.png`, `favicon.*`   | Link preview image and icons                                    |
 | `vercel.json`           | Clean URLs, security headers, cache rules                       |
@@ -49,3 +49,8 @@ vercel deploy --prod
 
 Projects live in `index.html` under `#work` (client work at VirtueNetz) and `#projects`
 (my own projects). Each row is one `<li>`; copy one and change the text and tags.
+
+A client row can link a public demo that runs on fictional data: see the HR Recruitment
+Platform row (`project--demo` class, a `.project__note`, a "Live demo" link and a
+`.project__shots` block with two lazy-loaded WebP screenshots, 1400 px and 640 px wide).
+The Graphy Arabia row has a comment marking where its demo goes once one exists.
