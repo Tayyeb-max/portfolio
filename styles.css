@@ -541,6 +541,8 @@ section { padding-inline: var(--gutter); }
   border-top: var(--rule);
 }
 .own__item:first-child { padding-top: 0; border-top: 0; }
+.own__item--feature { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; }
+.own__item--feature .own__more { grid-area: auto / 1 / auto / -1; margin-top: 0; }
 .own__shot {
   display: block;
   overflow: hidden;
