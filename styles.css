@@ -591,6 +591,8 @@ figure { margin: 0; }
   .stack__grid { grid-template-columns: minmax(0, 1fr); }
   .built { grid-template-columns: minmax(0, 1fr); }
   .built li, .built li:nth-child(5) { grid-column: span 1; }
+  .built__vis { min-height: 92px; gap: 12px; }
+  .built__name { font-size: 20px; }
   .facts div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .contact__email { padding: 14px 18px; font-size: 17px; }
 }
