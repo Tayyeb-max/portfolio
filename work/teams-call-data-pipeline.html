@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teams call-data pipeline case study | Tayyeb Aslam, Full-Stack Developer</title>
+  <meta name="description" content="Microsoft Teams call records loaded every night with Python on Azure Functions. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="author" content="Tayyeb Aslam" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://tayyabaslam.dev/work/teams-call-data-pipeline" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Tayyeb Aslam" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Teams call-data pipeline case study" />
+  <meta property="og:description" content="Microsoft Teams call records loaded every night with Python on Azure Functions. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta property="og:url" content="https://tayyabaslam.dev/work/teams-call-data-pipeline" />
+  <meta property="og:image" content="https://tayyabaslam.dev/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait and the line I build whole products, from the database to the last pixel" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Teams call-data pipeline case study" />
+  <meta name="twitter:description" content="Microsoft Teams call records loaded every night with Python on Azure Functions. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="twitter:image" content="https://tayyabaslam.dev/og.png" />
+  <meta name="twitter:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/space-mono-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/vendor/gsap.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="preload" href="/vendor/ScrollTrigger.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>(function(d){d.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("motion");setTimeout(function(){if(!window.__motionReady)d.classList.remove("motion")},2500)}})(document.documentElement);</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://tayyabaslam.dev/#person",
+      "name": "Tayyeb Aslam",
+      "url": "https://tayyabaslam.dev/",
+      "jobTitle": "Full-Stack Developer"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tayyabaslam.dev/work/teams-call-data-pipeline#work",
+      "name": "Teams call-data pipeline",
+      "description": "Nightly Microsoft Teams call-record pipeline on Azure Functions.",
+      "url": "https://tayyabaslam.dev/work/teams-call-data-pipeline",
+      "image": "https://tayyabaslam.dev/img/work/teams-pipeline/flow.webp",
+      "creator": {
+        "@id": "https://tayyabaslam.dev/#person"
+      },
+      "keywords": "Python, Azure Functions, Azure SQL"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tayyeb Aslam",
+          "item": "https://tayyabaslam.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://tayyabaslam.dev/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Teams call-data pipeline",
+          "item": "https://tayyabaslam.dev/work/teams-call-data-pipeline"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="page-detail">
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-azurefunctions" viewBox="0 0 24 24"><path fill="currentColor" d="M10.537.904L6.602 12.04l4.798.037-3.748 11.018v.002L17.996 8.39h-5.022L17.847.903h-3.824zM6.903 4.91a.585.585 0 0 0-.412.17L.155 11.285a.682.682 0 0 0 0 .865l6.448 6.396a.625.625 0 0 0 .824 0 .638.638 0 0 0 0-.865l-5.436-5.53a.641.641 0 0 1 0-.865l5.324-5.344a.574.574 0 0 0 0-.865.586.586 0 0 0-.412-.169zm10.193 0a.585.585 0 0 0-.412.17.572.572 0 0 0 0 .864l5.435 5.343a.64.64 0 0 1 0 .866l-5.548 5.53a.64.64 0 0 0 0 .865.625.625 0 0 0 .824 0l6.45-6.396a.68.68 0 0 0 0-.865l-6.337-6.208a.585.585 0 0 0-.412-.169z"/></symbol><symbol id="i-microsoftazure" viewBox="0 0 24 24"><path fill="currentColor" d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></symbol><symbol id="i-python" viewBox="0 0 24 24"><path fill="currentColor" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol></defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="/" class="brand" aria-label="Tayyeb Aslam, home">
+      <img class="brand__mark" src="/img/tayyeb.webp" width="100" height="100" alt="" decoding="async" />
+      <span class="brand__name">Tayyeb Aslam</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections"><a href="/#work">Work</a><a href="/#stack">Stack</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav>
+    <div class="nav__right">
+      <p class="nav__status"><i aria-hidden="true"></i>Available for work</p>
+      <a href="/#contact" class="btn btn--ink nav__cta">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="dhero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#work">Work</a></li><li aria-current="page">Teams call-data pipeline</li></ol></nav>
+        <p class="label label--light"><span>09</span> / Data pipeline · Sole developer</p>
+        <h1 class="dhero__title" id="t-page"><span class="sr-only">Teams call-data pipeline</span><span data-scramble="hero" aria-hidden="true">Teams call-data pipeline</span></h1>
+        <p class="dhero__tag">Microsoft Teams call records, loaded every night.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <article class="case case--teams case--flip detail" aria-labelledby="t-page">
+        <div class="case__visual">
+<div class="stage">
+<figure class="stage__main">
+<div class="browser">
+<span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url">Project docs · nightly flow</span></span>
+<img alt="Diagram of the nightly run: Microsoft Graph and the Teams Queue API are ingested into an ADLS raw lake, then loaded into Azure SQL, with alerts on failure" decoding="async" height="875" loading="lazy" sizes="(max-width: 900px) 88vw, 46vw" src="/img/work/teams-pipeline/flow-640.webp" srcset="/img/work/teams-pipeline/flow-640.webp 640w, /img/work/teams-pipeline/flow.webp 1400w" width="1400"/>
+</div>
+<figcaption>The nightly flow, from the diagram I wrote for the project docs</figcaption>
+</figure>
+</div>
+</div><div class="case__body"><div class="case__text"><p>Python on Azure Functions that loads Microsoft Teams call records every night into Data Lake Gen2 and Azure SQL, with automated data tests and alerts. Infrastructure is in Bicep, and CI runs the tests against SQL Server with dependency and secret scans.</p></div><aside aria-label="Facts and links" class="case__facts"><ul aria-label="Highlights" class="stats">
+<li><b>Nightly</b><span>scheduled load</span></li>
+<li><b>Bicep</b><span>infrastructure as code</span></li>
+<li><b>CI</b><span>tests, dependency and secret scans</span></li>
+</ul><ul aria-label="Tech" class="tags tags-i"><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-python"></use></svg>Python</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-azurefunctions"></use></svg>Azure Functions</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-microsoftazure"></use></svg>Azure SQL</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-microsoftazure"></use></svg>Bicep</li></ul></aside></div>
+      </article>
+    </div>
+
+    <nav class="wrap pager" aria-label="More work">
+      <a class="pager__link" href="/work/zatca-e-invoicing-gateway"><span class="pager__dir"><span aria-hidden="true">←</span> Previous</span><b>ZATCA e‑invoicing gateway</b></a>
+      <a class="pager__link pager__link--all" href="/#work"><span class="pager__dir">Back to</span><b>All work</b></a>
+      <a class="pager__link pager__link--next" href="/work/chitzy"><span class="pager__dir">Next <span aria-hidden="true">→</span></span><b>Chitzy</b></a>
+    </nav>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <p class="label label--light"><span>→</span> / Contact</p>
+        <div class="contact__main">
+          <h2 class="contact__title" id="contact-title" data-scramble><span class="dim">Hiring a full-stack</span> developer?</h2>
+          <div class="contact__row">
+            <a class="btn btn--lime btn--lg" href="mailto:tayyebaslam126@gmail.com">Email me</a>
+            <a class="contact__email" href="mailto:tayyebaslam126@gmail.com">tayyebaslam126@gmail.com</a>
+          </div>
+          <p class="contact__note">Email is the best way to reach me. WhatsApp works too.</p>
+          <ul class="contact__links">
+            <li><a href="tel:+923434957126">+92 343 4957126</a></li>
+            <li><a href="https://wa.me/923434957126" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF) <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="contact__dots" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tayyebaslam126@gmail.com">Email</a>
+        <a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF)</a>
+      </nav>
+      <p class="footer__copy">© 2026 Tayyeb Aslam <a href="#main">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

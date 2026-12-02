@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accounting &amp; HR suite case study | Tayyeb Aslam, Full-Stack Developer</title>
+  <meta name="description" content="Upgraded a multi-business accounting and HR app to Laravel 13 and PHP 8.4. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="author" content="Tayyeb Aslam" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://tayyabaslam.dev/work/accounting-hr-suite" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Tayyeb Aslam" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Accounting &amp; HR suite case study" />
+  <meta property="og:description" content="Upgraded a multi-business accounting and HR app to Laravel 13 and PHP 8.4. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta property="og:url" content="https://tayyabaslam.dev/work/accounting-hr-suite" />
+  <meta property="og:image" content="https://tayyabaslam.dev/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait and the line I build whole products, from the database to the last pixel" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Accounting &amp; HR suite case study" />
+  <meta name="twitter:description" content="Upgraded a multi-business accounting and HR app to Laravel 13 and PHP 8.4. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="twitter:image" content="https://tayyabaslam.dev/og.png" />
+  <meta name="twitter:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/space-mono-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/vendor/gsap.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="preload" href="/vendor/ScrollTrigger.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>(function(d){d.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("motion");setTimeout(function(){if(!window.__motionReady)d.classList.remove("motion")},2500)}})(document.documentElement);</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://tayyabaslam.dev/#person",
+      "name": "Tayyeb Aslam",
+      "url": "https://tayyabaslam.dev/",
+      "jobTitle": "Full-Stack Developer"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tayyabaslam.dev/work/accounting-hr-suite#work",
+      "name": "Accounting & HR suite",
+      "description": "Multi-business accounting and HR app upgraded to Laravel 13 and PHP 8.4.",
+      "url": "https://tayyabaslam.dev/work/accounting-hr-suite",
+      "image": "https://tayyabaslam.dev/img/work/accounting-hr/invoices.webp",
+      "creator": {
+        "@id": "https://tayyabaslam.dev/#person"
+      },
+      "keywords": "Laravel 13, PHP 8.4, Docker"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tayyeb Aslam",
+          "item": "https://tayyabaslam.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://tayyabaslam.dev/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Accounting & HR suite",
+          "item": "https://tayyabaslam.dev/work/accounting-hr-suite"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="page-detail">
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-docker" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></symbol><symbol id="i-laravel" viewBox="0 0 24 24"><path fill="currentColor" d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></symbol><symbol id="i-php" viewBox="0 0 24 24"><path fill="currentColor" d="M7.01 10.207h-.944l-.515 2.648h.838c.556 0 .97-.105 1.242-.314.272-.21.455-.559.55-1.049.092-.47.05-.802-.124-.995-.175-.193-.523-.29-1.047-.29zM12 5.688C5.373 5.688 0 8.514 0 12s5.373 6.313 12 6.313S24 15.486 24 12c0-3.486-5.373-6.312-12-6.312zm-3.26 7.451c-.261.25-.575.438-.917.551-.336.108-.765.164-1.285.164H5.357l-.327 1.681H3.652l1.23-6.326h2.65c.797 0 1.378.209 1.744.628.366.418.476 1.002.33 1.752a2.836 2.836 0 0 1-.305.847c-.143.255-.33.49-.561.703zm4.024.715l.543-2.799c.063-.318.039-.536-.068-.651-.107-.116-.336-.174-.687-.174H11.46l-.704 3.625H9.388l1.23-6.327h1.367l-.327 1.682h1.218c.767 0 1.295.134 1.586.401s.378.7.263 1.299l-.572 2.944h-1.389zm7.597-2.265a2.782 2.782 0 0 1-.305.847c-.143.255-.33.49-.561.703a2.44 2.44 0 0 1-.917.551c-.336.108-.765.164-1.286.164h-1.18l-.327 1.682h-1.378l1.23-6.326h2.649c.797 0 1.378.209 1.744.628.366.417.477 1.001.331 1.751zM17.766 10.207h-.943l-.516 2.648h.838c.557 0 .971-.105 1.242-.314.272-.21.455-.559.551-1.049.092-.47.049-.802-.125-.995s-.524-.29-1.047-.29z"/></symbol></defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="/" class="brand" aria-label="Tayyeb Aslam, home">
+      <img class="brand__mark" src="/img/tayyeb.webp" width="100" height="100" alt="" decoding="async" />
+      <span class="brand__name">Tayyeb Aslam</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections"><a href="/#work">Work</a><a href="/#stack">Stack</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav>
+    <div class="nav__right">
+      <p class="nav__status"><i aria-hidden="true"></i>Available for work</p>
+      <a href="/#contact" class="btn btn--ink nav__cta">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="dhero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#also">Work</a></li><li aria-current="page">Accounting &amp; HR suite</li></ol></nav>
+        <p class="label label--light"><span>16</span> / Also built · Laravel upgrade</p>
+        <h1 class="dhero__title" id="t-page"><span class="sr-only">Accounting &amp; HR suite</span><span data-scramble="hero" aria-hidden="true">Accounting &amp; HR suite</span></h1>
+        <p class="dhero__tag">A large multi-business accounting and HR app, upgraded.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <article class="case case--suite detail" aria-labelledby="t-page">
+        <div class="case__visual">
+<div class="stage">
+<figure class="stage__main">
+<div class="browser">
+<span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url">Accounting &amp; HR suite · demo data</span></span>
+<img alt="Accounting &amp; HR suite: invoice list with customers, totals, amounts due and status (demo company)" decoding="async" height="875" loading="lazy" sizes="(max-width: 900px) 88vw, 46vw" src="/img/work/accounting-hr/invoices-640.webp" srcset="/img/work/accounting-hr/invoices-640.webp 640w, /img/work/accounting-hr/invoices.webp 1400w" width="1400"/>
+</div>
+<figcaption>Invoices (demo company and data)</figcaption>
+</figure>
+</div>
+</div><div class="case__body"><div class="case__text"><p>Upgraded a large multi-business accounting and HR app to Laravel 13 and PHP 8.4 and containerised it with Docker.</p></div><aside aria-label="Facts and links" class="case__facts"><ul aria-label="Tech" class="tags tags-i"><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-laravel"></use></svg>Laravel 13</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-php"></use></svg>PHP 8.4</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-docker"></use></svg>Docker</li></ul><p class="case__note">Screenshots are from a local run with demo data, not client data.</p></aside></div><div class="case__gallery">
+<figure>
+<div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+<img alt="Accounting &amp; HR suite dashboard: income, expenses, invoices due and a cash-flow chart (demo company)" decoding="async" height="875" loading="lazy" sizes="(max-width: 700px) 88vw, 30vw" src="/img/work/accounting-hr/dashboard-640.webp" srcset="/img/work/accounting-hr/dashboard-640.webp 640w, /img/work/accounting-hr/dashboard.webp 1400w" width="1400"/>
+</div>
+<figcaption>Dashboard with cash flow</figcaption>
+</figure>
+<figure>
+<div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+<img alt="Accounting &amp; HR suite payslips: employees, month, net salary and payment status (demo data)" decoding="async" height="875" loading="lazy" sizes="(max-width: 700px) 88vw, 30vw" src="/img/work/accounting-hr/payslips-640.webp" srcset="/img/work/accounting-hr/payslips-640.webp 640w, /img/work/accounting-hr/payslips.webp 1400w" width="1400"/>
+</div>
+<figcaption>Payslips</figcaption>
+</figure>
+<figure>
+<div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+<img alt="Accounting &amp; HR suite staff list: employee ID, names, department, designation and salary (demo data)" decoding="async" height="875" loading="lazy" sizes="(max-width: 700px) 88vw, 30vw" src="/img/work/accounting-hr/staff-640.webp" srcset="/img/work/accounting-hr/staff-640.webp 640w, /img/work/accounting-hr/staff.webp 1400w" width="1400"/>
+</div>
+<figcaption>Staff list</figcaption>
+</figure>
+</div>
+      </article>
+    </div>
+
+    <nav class="wrap pager" aria-label="More work">
+      <a class="pager__link" href="/work/fixo-report-builder"><span class="pager__dir"><span aria-hidden="true">←</span> Previous</span><b>Fixo Report Builder</b></a>
+      <a class="pager__link pager__link--all" href="/#also"><span class="pager__dir">Back to</span><b>All work</b></a>
+      <a class="pager__link pager__link--next" href="/work/dentaflow"><span class="pager__dir">Next <span aria-hidden="true">→</span></span><b>DentaFlow</b></a>
+    </nav>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <p class="label label--light"><span>→</span> / Contact</p>
+        <div class="contact__main">
+          <h2 class="contact__title" id="contact-title" data-scramble><span class="dim">Hiring a full-stack</span> developer?</h2>
+          <div class="contact__row">
+            <a class="btn btn--lime btn--lg" href="mailto:tayyebaslam126@gmail.com">Email me</a>
+            <a class="contact__email" href="mailto:tayyebaslam126@gmail.com">tayyebaslam126@gmail.com</a>
+          </div>
+          <p class="contact__note">Email is the best way to reach me. WhatsApp works too.</p>
+          <ul class="contact__links">
+            <li><a href="tel:+923434957126">+92 343 4957126</a></li>
+            <li><a href="https://wa.me/923434957126" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF) <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="contact__dots" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tayyebaslam126@gmail.com">Email</a>
+        <a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF)</a>
+      </nav>
+      <p class="footer__copy">© 2026 Tayyeb Aslam <a href="#main">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

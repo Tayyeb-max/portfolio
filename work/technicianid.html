@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechnicianID case study | Tayyeb Aslam, Full-Stack Developer</title>
+  <meta name="description" content="API work for a horse-survey app: bulk survey sync, email OTP and Docker. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="author" content="Tayyeb Aslam" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://tayyabaslam.dev/work/technicianid" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Tayyeb Aslam" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="TechnicianID case study" />
+  <meta property="og:description" content="API work for a horse-survey app: bulk survey sync, email OTP and Docker. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta property="og:url" content="https://tayyabaslam.dev/work/technicianid" />
+  <meta property="og:image" content="https://tayyabaslam.dev/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait and the line I build whole products, from the database to the last pixel" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TechnicianID case study" />
+  <meta name="twitter:description" content="API work for a horse-survey app: bulk survey sync, email OTP and Docker. Case study by Tayyeb Aslam, full-stack developer." />
+  <meta name="twitter:image" content="https://tayyabaslam.dev/og.png" />
+  <meta name="twitter:image:alt" content="Tayyeb Aslam, Full-Stack Developer: dot-matrix portrait" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/fonts/space-mono-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/space-mono-700.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/vendor/gsap.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="preload" href="/vendor/ScrollTrigger.min.js" as="script" media="(min-width: 1001px) and (hover: hover) and (pointer: fine)" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script>(function(d){d.classList.add("js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){d.classList.add("motion");setTimeout(function(){if(!window.__motionReady)d.classList.remove("motion")},2500)}})(document.documentElement);</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://tayyabaslam.dev/#person",
+      "name": "Tayyeb Aslam",
+      "url": "https://tayyabaslam.dev/",
+      "jobTitle": "Full-Stack Developer"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tayyabaslam.dev/work/technicianid#work",
+      "name": "TechnicianID",
+      "description": "API work for a horse-survey app.",
+      "url": "https://tayyabaslam.dev/work/technicianid",
+      "image": "https://tayyabaslam.dev/img/work/technicianid/dashboard.webp",
+      "creator": {
+        "@id": "https://tayyabaslam.dev/#person"
+      },
+      "keywords": "Node.js, Express, Docker"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tayyeb Aslam",
+          "item": "https://tayyabaslam.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://tayyabaslam.dev/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TechnicianID",
+          "item": "https://tayyabaslam.dev/work/technicianid"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="page-detail">
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-docker" viewBox="0 0 24 24"><path fill="currentColor" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/></symbol><symbol id="i-express" viewBox="0 0 24 24"><path fill="currentColor" d="M12.262 16.666h1.146l6.975-9.325H19.22zm9.778 1.441v.004l-4.334-5.706-.557.74 4.873 6.682H.945V4.173h9.505l5.026 6.7.574-.772-4.374-5.928h.003l-.719-.945H0v17.544h24zM10.917 8.705a3.8 3.8 0 0 0-1.292-1.183q-.796-.45-1.916-.45c-.746 0-1.37.14-1.906.424a3.76 3.76 0 0 0-1.31 1.12 4.9 4.9 0 0 0-.75 1.581 7.17 7.17 0 0 0 0 3.696c.148.567.402 1.101.75 1.573a3.5 3.5 0 0 0 1.31 1.066q.803.39 1.906.389 1.77 0 2.739-.868.966-.867 1.328-2.457h-1.139q-.271 1.084-.977 1.734-.704.651-1.952.65-.812 0-1.392-.342a3.1 3.1 0 0 1-.957-.869 3.5 3.5 0 0 1-.551-1.182 5 5 0 0 1-.17-1.133 9 9 0 0 0-.015-.286 4.5 4.5 0 0 1 .015-.829c.047-.418.147-.83.296-1.223A3.7 3.7 0 0 1 5.54 9.05a2.9 2.9 0 0 1 .922-.742q.541-.28 1.246-.28c.47 0 .869.093 1.23.28q.541.281.922.742.379.461.587 1.057t.225 1.246H5.625l.004.957h6.182a7.3 7.3 0 0 0-.18-1.924 4.9 4.9 0 0 0-.715-1.68z"/></symbol><symbol id="i-nodedotjs" viewBox="0 0 24 24"><path fill="currentColor" d="M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"/></symbol></defs></svg>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a href="/" class="brand" aria-label="Tayyeb Aslam, home">
+      <img class="brand__mark" src="/img/tayyeb.webp" width="100" height="100" alt="" decoding="async" />
+      <span class="brand__name">Tayyeb Aslam</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections"><a href="/#work">Work</a><a href="/#stack">Stack</a><a href="/#experience">Experience</a><a href="/#contact">Contact</a></nav>
+    <div class="nav__right">
+      <p class="nav__status"><i aria-hidden="true"></i>Available for work</p>
+      <a href="/#contact" class="btn btn--ink nav__cta">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="dhero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#also">Work</a></li><li aria-current="page">TechnicianID</li></ol></nav>
+        <p class="label label--light"><span>14</span> / Also built · API work</p>
+        <h1 class="dhero__title" id="t-page"><span class="sr-only">TechnicianID</span><span data-scramble="hero" aria-hidden="true">TechnicianID</span></h1>
+        <p class="dhero__tag">API work for a horse-survey app.</p>
+      </div>
+    </header>
+    <div class="wrap">
+      <article class="case case--tid detail" aria-labelledby="t-page">
+        <div class="case__visual">
+<div class="stage">
+<figure class="stage__main">
+<div class="browser">
+<span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span><span class="browser__url">TechnicianID · demo data</span></span>
+<img alt="TechnicianID admin dashboard: survey counts, survey activity and status distribution (local run, demo data)" decoding="async" height="875" loading="lazy" sizes="(max-width: 900px) 88vw, 46vw" src="/img/work/technicianid/dashboard-640.webp" srcset="/img/work/technicianid/dashboard-640.webp 640w, /img/work/technicianid/dashboard.webp 1400w" width="1400"/>
+</div>
+<figcaption>Admin dashboard (local run, demo data)</figcaption>
+</figure>
+</div>
+</div><div class="case__body"><div class="case__text"><p>API work for a horse-survey app: admin endpoints, bulk survey sync, email OTP verification and the Docker setup.</p></div><aside aria-label="Facts and links" class="case__facts"><ul aria-label="Tech" class="tags tags-i"><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-nodedotjs"></use></svg>Node.js</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-express"></use></svg>Express</li><li><svg aria-hidden="true" class="ico" viewbox="0 0 24 24"><use href="#i-docker"></use></svg>Docker</li></ul><p class="case__note">Screenshots are from a local run with demo data, not client data.</p></aside></div><div class="case__gallery case__gallery--2">
+<figure>
+<div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+<img alt="TechnicianID surveys list with horse, surveyor, tattoo number, dates and approval status (local run, demo data)" decoding="async" height="875" loading="lazy" sizes="(max-width: 700px) 88vw, 30vw" src="/img/work/technicianid/surveys-640.webp" srcset="/img/work/technicianid/surveys-640.webp 640w, /img/work/technicianid/surveys.webp 1400w" width="1400"/>
+</div>
+<figcaption>Surveys with their review status</figcaption>
+</figure>
+<figure>
+<div class="browser browser--mini"><span class="browser__bar"><span class="dots"><i></i><i></i><i></i></span></span>
+<img alt="TechnicianID horse assignment: technicians, horse tattoo, name, year of birth, colour and survey status (local run, demo data)" decoding="async" height="875" loading="lazy" sizes="(max-width: 700px) 88vw, 30vw" src="/img/work/technicianid/horse-assignment-640.webp" srcset="/img/work/technicianid/horse-assignment-640.webp 640w, /img/work/technicianid/horse-assignment.webp 1400w" width="1400"/>
+</div>
+<figcaption>Assigning horses to technicians</figcaption>
+</figure>
+</div>
+      </article>
+    </div>
+
+    <nav class="wrap pager" aria-label="More work">
+      <a class="pager__link" href="/work/fusiongo"><span class="pager__dir"><span aria-hidden="true">←</span> Previous</span><b>FusionGo</b></a>
+      <a class="pager__link pager__link--all" href="/#also"><span class="pager__dir">Back to</span><b>All work</b></a>
+      <a class="pager__link pager__link--next" href="/work/fixo-report-builder"><span class="pager__dir">Next <span aria-hidden="true">→</span></span><b>Fixo Report Builder</b></a>
+    </nav>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <p class="label label--light"><span>→</span> / Contact</p>
+        <div class="contact__main">
+          <h2 class="contact__title" id="contact-title" data-scramble><span class="dim">Hiring a full-stack</span> developer?</h2>
+          <div class="contact__row">
+            <a class="btn btn--lime btn--lg" href="mailto:tayyebaslam126@gmail.com">Email me</a>
+            <a class="contact__email" href="mailto:tayyebaslam126@gmail.com">tayyebaslam126@gmail.com</a>
+          </div>
+          <p class="contact__note">Email is the best way to reach me. WhatsApp works too.</p>
+          <ul class="contact__links">
+            <li><a href="tel:+923434957126">+92 343 4957126</a></li>
+            <li><a href="https://wa.me/923434957126" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF) <span aria-hidden="true">↓</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="contact__dots" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <nav class="footer__links" aria-label="Elsewhere">
+        <a href="https://github.com/Tayyeb-max" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/tayyeb-aslam/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:tayyebaslam126@gmail.com">Email</a>
+        <a href="/Tayyeb-Aslam-CV.pdf" download>CV (PDF)</a>
+      </nav>
+      <p class="footer__copy">© 2026 Tayyeb Aslam <a href="#main">Back to top <span aria-hidden="true">↑</span></a></p>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
