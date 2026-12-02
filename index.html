@@ -211,6 +211,8 @@
                 <h3 class="project__title">Quick Switch 24/7</h3>
                 <p class="project__desc">A B2B marketplace between SIM port-number vendors and resellers. It manages 1,600+ carrier numbers, 570+ of them sold, through three portals (79 pages) and a separate NestJS API.</p>
                 <p class="project__desc">On both sides I built orders, disputes with refunds and replacements, the cascade that routes supply requests to vendors, the vendor payout ledger, audit logging and encrypted carrier credentials.</p>
+                <p class="own__links project__links"><a href="https://quickswitch247.com" target="_blank" rel="noopener">quickswitch247.com <span aria-hidden="true">↗</span></a></p>
+                <p class="project__note">Invitation-only platform: the public site is its sign-in page, so there are no screenshots here.</p>
               </div>
               <ul class="project__tags" aria-label="Tech">
                 <li>Next.js</li><li>TypeScript</li><li>NestJS</li><li>PostgreSQL</li>
@@ -249,8 +251,14 @@
               </div>
             </li>
 
-            <li class="project reveal">
+            <li class="project project--feature reveal">
               <span class="project__no">05</span>
+              <figure class="project__hero">
+                <div class="own__shot">
+                  <img src="/img/work/clinic-finance/app-screens-640.webp" srcset="/img/work/clinic-finance/app-screens-640.webp 640w, /img/work/clinic-finance/app-screens.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="Three Android app screens: today's profit at a glance, recording a patient payment, and the calculator built into the amount field" />
+                </div>
+                <figcaption>Android app, from its store-listing images (sample figures, clinic name hidden)</figcaption>
+              </figure>
               <div class="project__main">
                 <p class="project__role">Web + API + Android</p>
                 <h3 class="project__title">Clinic Finance Manager</h3>
@@ -276,10 +284,10 @@
             <li class="project project--feature reveal">
               <span class="project__no">07</span>
               <figure class="project__hero">
-                <div class="own__shot">
-                  <img src="/img/work/trustbrig/landing-640.webp" srcset="/img/work/trustbrig/landing-640.webp 640w, /img/work/trustbrig/landing.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="875" loading="lazy" decoding="async" alt="TrustBrig home page: The operating ecosystem for secure global transactions" />
+                <div class="own__shot own__shot--wide">
+                  <img src="/img/work/trustbrig/admin-dashboard-640.webp" srcset="/img/work/trustbrig/admin-dashboard-640.webp 640w, /img/work/trustbrig/admin-dashboard.webp 1400w" sizes="(max-width: 560px) 92vw, (max-width: 860px) 84vw, 56vw" width="1400" height="800" loading="lazy" decoding="async" alt="Operator console dashboard with escrow totals, an escrow value flow chart and an escrow activity chart, in dark theme" />
                 </div>
-                <figcaption>TrustBrig’s public site. My part was the admin console</figcaption>
+                <figcaption>The operator console in its white-label build (local run, demo numbers)</figcaption>
               </figure>
               <div class="project__main">
                 <p class="project__role">Admin console</p>
@@ -335,69 +343,18 @@
               </div>
             </li>
 
-            <li class="project reveal">
-              <span class="project__no">10</span>
-              <div class="project__main">
-                <p class="project__role">API + admin panel</p>
-                <h3 class="project__title">FusionGo</h3>
-                <p class="project__desc">A shipment and delivery platform. I built the shipment and driver modules of the API, including delivery completion with a signature and live driver location over Socket.IO, plus the matching admin pages for shipments, drivers and task assignment.</p>
-              </div>
-              <ul class="project__tags" aria-label="Tech">
-                <li>Express</li><li>PostgreSQL</li><li>Socket.IO</li><li>Next.js</li>
-              </ul>
-            </li>
-
-            <li class="project reveal">
-              <span class="project__no">11</span>
-              <div class="project__main">
-                <p class="project__role">API</p>
-                <h3 class="project__title">TechnicianID</h3>
-                <p class="project__desc">A system for technicians who carry out horse surveys, with an admin panel that assigns the horses. On the API I built admin endpoints, bulk survey sync, email OTP verification and the Docker setup.</p>
-              </div>
-              <ul class="project__tags" aria-label="Tech">
-                <li>Node.js</li><li>Express</li><li>Docker</li>
-              </ul>
-            </li>
-
-            <li class="project reveal">
-              <span class="project__no">12</span>
-              <div class="project__main">
-                <p class="project__role">Internal tool</p>
-                <h3 class="project__title">Fixo Report Builder</h3>
-                <p class="project__desc">Office staff photograph a technician’s paper form, an LLM reads it into a draft report, staff check it against the photo, and the app issues a branded PDF. I set up the Supabase schema, migrations and sign-in, and worked on the report editor, the scan retries and the PDF layout.</p>
-              </div>
-              <ul class="project__tags" aria-label="Tech">
-                <li>Next.js</li><li>Supabase</li><li>React PDF</li>
-              </ul>
-            </li>
-
-            <li class="project reveal">
-              <span class="project__no">13</span>
-              <div class="project__main">
-                <p class="project__role">Laravel</p>
-                <h3 class="project__title">VN Account Solution</h3>
-                <p class="project__desc">An accounting and invoicing app in Laravel. I fixed and shipped changes from staging to live: invoices and overdue status, transactions, purchase-history filters and email templates.</p>
-              </div>
-              <ul class="project__tags" aria-label="Tech">
-                <li>Laravel</li><li>PHP</li>
-              </ul>
-            </li>
-
-            <li class="project reveal">
-              <span class="project__no">14</span>
-              <div class="project__main">
-                <p class="project__role">Upgrade · CI/CD</p>
-                <h3 class="project__title">Laravel 13 upgrade</h3>
-                <p class="project__desc">Upgraded a large multi-business accounting and HR app to Laravel 13 and PHP 8.4 and containerised it with Docker. I’ve also set up GitHub Actions CI/CD on several projects.</p>
-              </div>
-              <ul class="project__tags" aria-label="Tech">
-                <li>Laravel</li><li>PHP 8.4</li><li>Docker</li><li>GitHub Actions</li>
-              </ul>
-            </li>
           </ol>
 
           <div class="also reveal">
-            <h3 class="also__title">Also worked on</h3>
+            <h3 class="also__title">Also built</h3>
+            <ul class="built">
+              <li><strong>FusionGo</strong> Shipment and driver modules for a delivery platform’s Express API and Next.js admin, with live driver location over Socket.IO. <span class="built__tags">Express · PostgreSQL · Socket.IO</span></li>
+              <li><strong>TechnicianID</strong> API work for a horse-survey app: admin endpoints, bulk survey sync, email OTP verification and the Docker setup. <span class="built__tags">Node.js · Express · Docker</span></li>
+              <li><strong>Fixo Report Builder</strong> Internal tool that reads photos of paper forms into draft reports and issues PDFs; I set up the Supabase schema and sign-in and worked on the report editor. <span class="built__tags">Next.js · Supabase</span></li>
+              <li><strong>VN Account Solution</strong> Fixes and releases for a Laravel accounting app: invoices, overdue status, transactions and email templates. <span class="built__tags">Laravel · PHP</span></li>
+              <li><strong>Accounting &amp; HR suite</strong> Upgraded a large multi-business accounting and HR app to Laravel 13 and PHP 8.4 and containerised it with Docker. <span class="built__tags">Laravel 13 · PHP 8.4 · Docker</span></li>
+            </ul>
+            <h3 class="also__title also__title--sub">Also worked on</h3>
             <ul class="also__list">
               <li>Kitchen Konnect</li><li>Global Resource Advisor</li><li>Leave management system</li><li>Pacoon</li>
             </ul>
