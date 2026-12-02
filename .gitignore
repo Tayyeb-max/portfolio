@@ -7,3 +7,4 @@ docs/references/*.png
 node_modules
 .vercel
 .env*
+docs/screenshots/
