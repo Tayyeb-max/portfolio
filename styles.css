@@ -524,6 +524,7 @@ section { padding-inline: var(--gutter); }
   transition: box-shadow .35s var(--ease), transform .35s var(--ease);
 }
 .own__shot img { aspect-ratio: 16 / 10; width: 100%; object-fit: cover; object-position: top; }
+.own__shot--wide img { aspect-ratio: 16 / 9; }
 @media (hover: hover) {
   .own__item:hover .own__shot { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 color-mix(in srgb, var(--accent) 30%, transparent); }
 }
