@@ -8,3 +8,6 @@ node_modules
 .vercel
 .env*
 docs/screenshots/
+
+# screenshot candidates gathered by other tools; not part of the site
+assets/work-candidates/
