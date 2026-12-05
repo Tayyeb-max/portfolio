@@ -215,6 +215,20 @@ mark { color: inherit; background: none; }
 .job__notes li + li { margin-top: 10px; }
 .job__notes li::before { content: "—"; position: absolute; left: 0; color: var(--ink); }
 
+/* ---------------------------------------------------------------- awards */
+.awards__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)) minmax(0, 1fr); gap: 24px clamp(20px, 2.6vw, 40px); align-items: start; margin-left: 234px; }
+.award { border-left: 1px solid var(--ink); background: var(--soft); }
+.award__img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--hair); }
+.award__cap { display: block; padding: 14px 16px 18px; font-size: 16px; line-height: 1.5; color: var(--text); }
+.award__cap b { display: block; font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.award__cap span { color: var(--muted); }
+.awards__more { display: grid; gap: 14px; align-content: start; }
+.awards__more .award__cap { background: var(--soft); border-left: 1px solid var(--ink); }
+.awards__more .lnk { justify-self: start; }
+@media (max-width: 1180px) { .awards__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .awards__more { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); } .awards__more .lnk { grid-column: 1 / -1; } }
+@media (max-width: 900px) { .awards__grid { margin-left: 0; } }
+@media (max-width: 640px) { .awards__grid, .awards__more { grid-template-columns: 1fr; } }
+
 /* ---------------------------------------------------------------- contact + footer */
 .contact { position: relative; overflow: hidden; background: var(--ink); color: #fff; padding: clamp(64px, 8vw, 110px) 0 clamp(110px, 11vw, 160px); }
 .contact__grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(150px, 210px) 1fr; gap: 24px; }
